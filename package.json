@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-genetics",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Genetics Lab screen, Coat Explorer sandbox, Pairing Comparison matrix, carrier filters, and mounted genetics panels for The Free Pedigree Project (core carrierGenetics & geneticsEngine live in @askkim/pedigree-host).",
   "license": "AGPL-3.0-or-later",
@@ -29,6 +29,10 @@
     "./carrierTestCandidates": {
       "types": "./src/carrierTestCandidates.ts",
       "import": "./src/carrierTestCandidates.ts"
+    },
+    "./ColorGeneticsNotice": {
+      "types": "./src/plugin/src/components/ColorGeneticsNotice.tsx",
+      "import": "./src/plugin/src/components/ColorGeneticsNotice.tsx"
     }
   },
   "files": [

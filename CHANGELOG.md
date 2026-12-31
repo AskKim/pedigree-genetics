@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0-alpha.3
+
+- Added clean named subpath exports: `./ColorGeneticsNotice`.
+
 ## 0.1.0-alpha.2 (2026-12-29)
 
 - Export `./carrierTestCandidates` subpath via `@askkim/pedigree-host`.
